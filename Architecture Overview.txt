@@ -1,0 +1,11 @@
+CSV → S3 (/raw)
+      ↓
+Glue Crawler → Data Catalog (raw table)
+      ↓
+Glue ETL Job (Spark transform)
+      ↓
+S3 (/processed Parquet)
+      ↓
+Glue Crawler → Catalog (processed table)
+      ↓
+Athena Query
