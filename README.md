@@ -1,6 +1,8 @@
 # Serverless-ETL-pipeline-using-S3-Glue-Athena-on-Amazon-Web-Services
 Raw files land in S3. A Glue crawler infers schema and stores metadata in Data Catalog. A Glue Spark job reads raw data, transforms it, and writes optimized parquet files back to S3. Another crawler catalogs processed data, and Athena queries both datasets using SQL without managing infrastructure.
 
+<img width="1414" height="982" alt="image" src="https://github.com/user-attachments/assets/46c903fe-48ff-4b9e-adfc-12b6b7c839ea" />
+
 
 Here’s a step-by-step beginner → production-style guide to build a Serverless ETL pipeline using S3 + Glue + Athena on Amazon Web Services.
 
